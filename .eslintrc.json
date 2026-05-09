@@ -1,0 +1,18 @@
+{
+  "extends": "@eslint/js",
+  "ignorePatterns": ["dist", ".eslintignore"],
+  "parserOptions": {
+    "ecmaVersion": 2020,
+    "sourceType": "module",
+    "ecmaFeatures": {
+      "jsx": true
+    }
+  },
+  "env": {
+    "browser": true,
+    "es2020": true
+  },
+  "rules": {
+    "no-unused-vars": "warn"
+  }
+}

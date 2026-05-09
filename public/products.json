@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Black Abaya",
+    "price": 89.99,
+    "image": "https://res.cloudinary.com/dxyzfxtdg/image/upload/v1776945222/Black_Luxury_Abaya_hzli7c.webp",
+    "description": "Traditional black abaya with elegant embroidery",
+    "category": "classic",
+    "stock": 15,
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "name": "Printed Abaya",
+    "price": 99.99,
+    "image": "https://res.cloudinary.com/dxyzfxtdg/image/upload/v1776945601/Printed_Abaya_hzvict.jpg",
+    "description": "Contemporary blue abaya with modern design",
+    "category": "modern",
+    "stock": 8,
+    "rating": 4.9
+  },
+  {
+    "id": 3,
+    "name": "Bisht Abaya",
+    "price": 149.99,
+    "image": "https://res.cloudinary.com/dxyzfxtdg/image/upload/v1776945533/bisht_abaya_nozras.webp",
+    "description": "Premium abaya with intricate embroidery details",
+    "category": "luxury",
+    "stock": 5,
+    "rating": 5
+  },
+  {
+    "id": 4,
+    "name": "Butterfly Cuts Abaya",
+    "price": 79.99,
+    "image": "https://res.cloudinary.com/dxyzfxtdg/image/upload/v1776945900/butterfly_cuts_vwaztl.webp",
+    "description": "Comfortable maroon abaya for everyday wear",
+    "category": "casual",
+    "stock": 12,
+    "rating": 4.2
+  },
+  {
+    "id": 5,
+    "name": "Elegant Beige Abaya",
+    "price": 109.99,
+    "image": "https://res.cloudinary.com/dxyzfxtdg/image/upload/v1776945601/Printed_Abaya_hzvict.jpg",
+    "description": "Sophisticated beige abaya with minimalist design",
+    "category": "modern",
+    "stock": 10,
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "name": "Royal Purple Abaya",
+    "price": 119.99,
+    "image": "https://res.cloudinary.com/dxyzfxtdg/image/upload/v1776945222/Black_Luxury_Abaya_hzli7c.webp",
+    "description": "Regal purple abaya perfect for special occasions",
+    "category": "luxury",
+    "stock": 7,
+    "rating": 4.9
+  }
+]
